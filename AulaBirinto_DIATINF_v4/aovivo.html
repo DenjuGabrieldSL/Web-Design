@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AulaBirinto - encontre sua sala sem complicação no IFRN CNAT">
+    <title>Ao vivo | AulaBirinto</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <script src="js/community.js"></script>
+  </head>
+  <body data-page="aovivo">
+    <!-- Cabeçalho com a logo -->
+    <header class="topbar">
+      <div class="top-inner">
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="AulaBirinto — encontre sua sala sem complicação"></a>
+        <div class="user-chip">● Área demonstrativa · IFRN CNAT</div>
+      </div>
+    </header>
+
+    <!-- Menu principal -->
+    <nav aria-label="Navegação principal">
+      <div class="nav-inner">
+        <a href="index.html">Início</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="aovivo.html">Ao vivo</a>
+        <a href="chat.html">Converse Aqui</a>
+        <a href="forum.html">Fórum</a>
+        <div class="dropdown">
+          <a class="dropdown-label" href="cadastro1.html">Cadastros ▾</a>
+          <div class="submenu">
+            <a href="cadastro1.html">Salas de aula</a>
+            <a href="cadastro2.html">Turmas</a>
+            <a href="cadastro3.html">Avisos de mudança</a>
+          </div>
+        </div>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+
+    <!-- Conteúdo da página -->
+    <main class="container">
+      <div class="eyebrow">Ao vivo</div>
+      <h1 class="page-title">Mudanças de sala em tempo real</h1>
+      <p class="page-intro">Acompanhe os avisos mais recentes, vote na confiabilidade e abra a nova sala direto no mapa.</p>
+      <div class="section-head">
+        <h2><span class="status active" id="dot">Ao vivo</span> <span class="muted" id="n"></span></h2>
+        <button class="chip" id="pz">⏸ Pausar</button>
+      </div>
+      <div id="feed"></div>
+      <div class="notice">
+        Os avisos desta página são gerados de forma simulada para demonstração; ainda não há
+        integração com dados reais.
+      </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+      <div class="footer-inner">
+        <div><strong>AULABIRINTO</strong> · Encontre sua sala sem complicação</div>
+        <div>Projeto acadêmico de Web Design · IFRN CNAT · 2026.2</div>
+        <div>Protótipo demonstrativo — dados fictícios</div>
+      </div>
+    </footer>
+
+    <!-- Scripts da página -->
+    <script src="js/salas.js"></script>
+    <script src="js/animations.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AulaBirinto - encontre sua sala sem complicação no IFRN CNAT">
+    <title>Fórum | AulaBirinto</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <script src="js/community.js"></script>
+  </head>
+  <body data-page="forum">
+    <!-- Cabeçalho com a logo -->
+    <header class="topbar">
+      <div class="top-inner">
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="AulaBirinto — encontre sua sala sem complicação"></a>
+        <div class="user-chip">● Área demonstrativa · IFRN CNAT</div>
+      </div>
+    </header>
+
+    <!-- Menu principal -->
+    <nav aria-label="Navegação principal">
+      <div class="nav-inner">
+        <a href="index.html">Início</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="aovivo.html">Ao vivo</a>
+        <a href="chat.html">Converse Aqui</a>
+        <a href="forum.html">Fórum</a>
+        <div class="dropdown">
+          <a class="dropdown-label" href="cadastro1.html">Cadastros ▾</a>
+          <div class="submenu">
+            <a href="cadastro1.html">Salas de aula</a>
+            <a href="cadastro2.html">Turmas</a>
+            <a href="cadastro3.html">Avisos de mudança</a>
+          </div>
+        </div>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+
+    <!-- Conteúdo da página -->
+    <main class="container">
+      <div class="eyebrow">Fórum</div>
+      <h1 class="page-title">Fórum da comunidade</h1>
+      <p class="page-intro">
+        Abra tópicos, tire dúvidas sobre salas e horários e ajude outros alunos a se encontrarem no
+        campus.
+      </p>
+      <div class="forum">
+        <section>
+          <div class="filters">
+            <input class="search" id="search" placeholder="Buscar tópicos..." aria-label="Buscar tópicos">
+            <select id="filter" aria-label="Categoria">
+              <option value="">Todas as categorias</option>
+              <option>Dúvidas</option>
+              <option>Salas e mapa</option>
+              <option>Avisos</option>
+              <option>Geral</option>
+            </select>
+          </div>
+          <div id="topics"></div>
+          <article class="panel" id="topic-detail" hidden></article>
+        </section>
+        <aside class="panel">
+          <h3 style="margin-top:0">Novo tópico</h3>
+          <form id="topic-form" class="form-grid">
+            <label>Título<input name="title" required maxlength="120"></label>
+            <label>
+              Categoria
+              <select name="category">
+                <option>Dúvidas</option>
+                <option>Salas e mapa</option>
+                <option>Avisos</option>
+                <option>Geral</option>
+              </select>
+            </label>
+            <label>Mensagem<textarea name="body" required maxlength="2000"></textarea></label>
+            <p id="feedback" role="alert" aria-live="polite"></p>
+            <button class="btn" type="submit">Publicar tópico</button>
+          </form>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+      <div class="footer-inner">
+        <div><strong>AULABIRINTO</strong> · Encontre sua sala sem complicação</div>
+        <div>Projeto acadêmico de Web Design · IFRN CNAT · 2026.2</div>
+        <div>Protótipo demonstrativo — dados fictícios</div>
+      </div>
+    </footer>
+
+    <!-- Scripts da página -->
+    <script src="js/salas.js"></script>
+    <script src="js/animations.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

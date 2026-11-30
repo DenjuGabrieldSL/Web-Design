@@ -1,0 +1,283 @@
+/* Botões de filtro, busca e botão pequeno */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 16px;
+}
+
+.chip {
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 30px;
+    padding: 8px 14px;
+    font: 700 .78rem Montserrat,Arial,sans-serif;
+    cursor: pointer;
+    transition: .2s;
+    color: var(--ink);
+}
+
+.chip:hover {
+    border-color: var(--green2);
+    transform: translateY(-2px);
+}
+
+.chip.on {
+    background: var(--green);
+    color: #fff;
+    border-color: var(--green);
+}
+
+.search {
+    width: 100%;
+    max-width: 360px;
+    border: 1px solid #cbd8d0;
+    border-radius: 30px;
+    padding: 11px 16px;
+    font: inherit;
+    font-size: .88rem;
+    margin-bottom: 12px;
+    background: #fff;
+}
+
+.search:focus {
+    outline: 0;
+    border-color: var(--green2);
+    box-shadow: 0 0 0 4px rgba(0,183,0,.15);
+}
+
+.btn.mini {
+    padding: 6px 11px;
+    font-size: .74rem;
+    border-radius: 8px;
+}
+
+/* Cards da página inicial viram links */
+a.card {
+    display: block;
+    color: inherit;
+}
+
+.card-cta {
+    display: inline-block;
+    margin-top: 12px;
+    font-weight: 800;
+    font-size: .82rem;
+    color: var(--green);
+    transition: letter-spacing .2s;
+}
+
+a.card:hover .card-cta {
+    letter-spacing: .6px;
+}
+
+.data-table tr.new {
+    animation: rv .45s backwards;
+}
+
+.data-table {
+    min-width: 780px;
+}
+
+/* Mapa interativo */
+.map-wrap {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.vp {
+    position: relative;
+    height: min(72vh,640px);
+    min-height: 380px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    touch-action: none;
+    cursor: grab;
+    user-select: none;
+}
+
+.vp:active {
+    cursor: grabbing;
+}
+
+.vp:fullscreen {
+    height: 100vh;
+    border-radius: 0;
+}
+
+.vp:focus-visible {
+    outline: 3px solid var(--red);
+}
+
+.stage {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform-origin: 0 0;
+    will-change: transform;
+}
+
+.stage.sm {
+    transition: transform .5s cubic-bezier(.2,.7,.2,1);
+}
+
+.stage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.hs {
+    position: absolute;
+    border: 2px solid transparent;
+    background: rgba(0,183,0,0);
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 0;
+    transition: background .2s,border-color .2s;
+}
+
+.hs:hover,
+.hs:focus-visible {
+    background: rgba(0,183,0,.25);
+    border-color: var(--green2);
+    outline: 0;
+}
+
+.hs.on {
+    background: rgba(217,38,29,.22);
+    border-color: var(--red);
+    animation: ping 1.6s infinite;
+}
+
+.hs.from {
+    background: rgba(104,185,44,.3);
+    border: 2px dashed var(--lime);
+}
+
+.zbar {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 3;
+}
+
+.zbar button {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #fff;
+    font: 800 1.1rem Montserrat,Arial,sans-serif;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: .2s;
+}
+
+.zbar button:hover {
+    background: var(--green2);
+    color: #fff;
+    transform: scale(1.08);
+}
+
+.hint {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    background: rgba(19,39,44,.85);
+    color: #fff;
+    font-size: .72rem;
+    padding: 6px 12px;
+    border-radius: 20px;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.side .panel {
+    margin-top: 0;
+}
+
+.side h3 {
+    margin-top: 0;
+}
+
+/* Painel "Ao vivo" */
+.live-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--green2);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow);
+    animation: up .5s backwards;
+}
+
+.lv {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.ago {
+    font-size: .75rem;
+    font-weight: 800;
+    color: var(--green);
+}
+
+.vote {
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font: 700 .78rem Montserrat,Arial,sans-serif;
+    cursor: pointer;
+}
+
+.vote:hover:not(:disabled) {
+    background: #eaf7e8;
+}
+
+.vote:disabled {
+    opacity: .55;
+    cursor: default;
+}
+
+/* Formulário de mensagem do chat */
+.cform {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.cform .search {
+    max-width: none;
+    margin: 0;
+    flex: 1;
+}
+
+@media (max-width: 900px) {
+    .map-wrap {
+        grid-template-columns: 1fr;
+    }
+    .vp {
+        height: 62vh;
+    }
+}

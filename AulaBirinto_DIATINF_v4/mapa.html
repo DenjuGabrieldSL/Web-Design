@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AulaBirinto - encontre sua sala sem complicação no IFRN CNAT">
+    <title>Mapa interativo | AulaBirinto</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <script src="js/community.js"></script>
+  </head>
+  <body data-page="mapa">
+    <!-- Cabeçalho com a logo -->
+    <header class="topbar">
+      <div class="top-inner">
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="AulaBirinto — encontre sua sala sem complicação"></a>
+        <div class="user-chip">● Área demonstrativa · IFRN CNAT</div>
+      </div>
+    </header>
+
+    <!-- Menu principal -->
+    <nav aria-label="Navegação principal">
+      <div class="nav-inner">
+        <a href="index.html">Início</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="aovivo.html">Ao vivo</a>
+        <a href="chat.html">Converse Aqui</a>
+        <a href="forum.html">Fórum</a>
+        <div class="dropdown">
+          <a class="dropdown-label" href="cadastro1.html">Cadastros ▾</a>
+          <div class="submenu">
+            <a href="cadastro1.html">Salas de aula</a>
+            <a href="cadastro2.html">Turmas</a>
+            <a href="cadastro3.html">Avisos de mudança</a>
+          </div>
+        </div>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+
+    <!-- Conteúdo da página -->
+    <main class="container">
+      <div class="eyebrow">Mapa interativo</div>
+      <h1 class="page-title">Nossa estrutura · DIATINF</h1>
+      <p class="page-intro">
+        Use a roda do mouse (ou pinça) para dar zoom, arraste para mover e clique em uma sala para
+        ver os detalhes.
+      </p>
+      <div class="map-wrap">
+        <div class="vp" id="vp" tabindex="0" aria-label="Planta interativa da DIATINF">
+          <div class="stage" id="stage"><img src="images/mapa.png" alt="Planta da estrutura da DIATINF, com prédio principal e anexo" draggable="false"></div>
+          <div class="zbar">
+            <button id="zi" aria-label="Aproximar">+</button>
+            <button id="zo" aria-label="Afastar">−</button>
+            <button id="zr" aria-label="Visão geral">⟲</button>
+            <button id="zf" aria-label="Tela cheia">⛶</button>
+          </div>
+          <div class="hint">🔍 <span id="zl">100%</span> · zoom: scroll ou pinça · mover: arrastar</div>
+        </div>
+        <aside class="side">
+          <input class="search" id="q" placeholder="Buscar sala (ex.: Laboratório 12)" aria-label="Buscar sala">
+          <div id="res" class="chips"></div>
+          <div class="chips">
+            <button class="chip" data-r="525,80,960,720">Prédio principal</button>
+            <button class="chip" data-r="120,400,250,780">Anexo 1º andar</button>
+            <button class="chip" data-r="300,400,430,780">Anexo 2º andar</button>
+          </div>
+          <div class="panel" id="info">
+            <h3>Selecione uma sala</h3>
+            <p class="muted">Clique em qualquer ambiente da planta ou use a busca.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+      <div class="footer-inner">
+        <div><strong>AULABIRINTO</strong> · Encontre sua sala sem complicação</div>
+        <div>Projeto acadêmico de Web Design · IFRN CNAT · 2026.2</div>
+        <div>Protótipo demonstrativo — dados fictícios</div>
+      </div>
+    </footer>
+
+    <!-- Scripts da página -->
+    <script src="js/salas.js"></script>
+    <script src="js/animations.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AulaBirinto - encontre sua sala sem complicação no IFRN CNAT">
+    <title>Cadastro de salas | AulaBirinto</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <script src="js/community.js"></script>
+  </head>
+  <body data-page="salas">
+    <!-- Cabeçalho com a logo -->
+    <header class="topbar">
+      <div class="top-inner">
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="AulaBirinto — encontre sua sala sem complicação"></a>
+        <div class="user-chip">● Área demonstrativa · IFRN CNAT</div>
+      </div>
+    </header>
+
+    <!-- Menu principal -->
+    <nav aria-label="Navegação principal">
+      <div class="nav-inner">
+        <a href="index.html">Início</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="aovivo.html">Ao vivo</a>
+        <a href="chat.html">Converse Aqui</a>
+        <a href="forum.html">Fórum</a>
+        <div class="dropdown">
+          <a class="dropdown-label" href="cadastro1.html">Cadastros ▾</a>
+          <div class="submenu">
+            <a href="cadastro1.html">Salas de aula</a>
+            <a href="cadastro2.html">Turmas</a>
+            <a href="cadastro3.html">Avisos de mudança</a>
+          </div>
+        </div>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+
+    <!-- Conteúdo da página -->
+    <main class="container">
+      <div class="eyebrow">Cadastros · 01</div>
+      <h1 class="page-title">Salas de aula</h1>
+      <p class="page-intro">
+        Todos os ambientes da planta da DIATINF: pesquise, filtre por tipo e abra a sala direto no
+        mapa. Capacidades e status são fictícios.
+      </p>
+      <div class="section-head">
+        <h2>Lista de salas</h2>
+        <span class="status active" id="cnt"></span>
+      </div>
+      <input class="search" id="q" placeholder="Buscar por nome ou código..." aria-label="Buscar sala">
+      <div class="chips">
+        <button class="chip on" data-t="Todos">Todos</button>
+        <button class="chip" data-t="Laboratório">Laboratórios</button>
+        <button class="chip" data-t="Audiovisual">Audiovisuais</button>
+        <button class="chip" data-t="Sala de professores">Salas de professores</button>
+        <button class="chip" data-t="Apoio">Apoio</button>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Ambiente</th>
+              <th>Local</th>
+              <th>Capacidade</th>
+              <th>Tipo</th>
+              <th>Status</th>
+              <th>Mapa</th>
+            </tr>
+          </thead>
+          <tbody id="rows">
+          </tbody>
+        </table>
+      </div>
+      <div class="notice">Capacidade e status são ilustrativos e não representam dados oficiais do IFRN.</div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+      <div class="footer-inner">
+        <div><strong>AULABIRINTO</strong> · Encontre sua sala sem complicação</div>
+        <div>Projeto acadêmico de Web Design · IFRN CNAT · 2026.2</div>
+        <div>Protótipo demonstrativo — dados fictícios</div>
+      </div>
+    </footer>
+
+    <!-- Scripts da página -->
+    <script src="js/salas.js"></script>
+    <script src="js/animations.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
